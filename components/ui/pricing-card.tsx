@@ -141,17 +141,17 @@ const PricingComponent: React.FC<PricingComponentProps> = ({
               <CardDescription className="text-sm mt-1">{plan.description}</CardDescription>
               <div className="mt-4">
                 <p className="text-4xl font-extrabold text-foreground">
-                  ${currentPrice}
+                  RM {currentPrice}
                   <span className="text-base font-normal text-muted-foreground ml-1">{priceSuffix}</span>
                 </p>
                 {billingCycle === 'annually' && (
                   <p className="text-xs text-muted-foreground mt-1">
-                    Billed annually (${plan.priceAnnually})
+                    Billed annually (RM {plan.priceAnnually})
                   </p>
                 )}
                 {billingCycle === 'annually' && (
                     <p className="text-xs text-muted-foreground line-through opacity-70 mt-1">
-                        ${originalMonthlyPrice}/mo
+                        RM {originalMonthlyPrice}/mo
                     </p>
                 )}
               </div>
